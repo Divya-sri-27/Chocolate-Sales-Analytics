@@ -82,7 +82,7 @@ Chocolate-Sales-Analytics/
 
 ## 👩‍💻 Author
 
-**Divya Sri Gundluru**
+**Gundluru Divya Sri**
 
 Aspiring Data Analyst | Power BI | SQL | Excel | Python
 
